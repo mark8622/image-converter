@@ -1,0 +1,6 @@
+# Image Batch Converter MVP Dependencies
+# Compatible with Python 3.11 and 3.13
+
+Pillow>=10.2.0
+tkinterdnd2>=0.5.0
+pyinstaller>=6.16.0
